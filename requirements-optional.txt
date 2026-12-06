@@ -1,0 +1,3 @@
+jax
+proxsuite
+# Install cyipopt with IPOPT separately (see docs/setup.md).
